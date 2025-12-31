@@ -1,0 +1,70 @@
+/* AppComponent styles: layout, spacing and simple card styles for child components */
+
+:host {
+	display: block;
+	box-sizing: border-box;
+	padding: 0 1rem 2rem;
+	--card-bg: #ffffff;
+	--card-radius: 12px;
+	--card-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+main.main {
+	padding-top: 1rem;
+}
+
+/* Make the custom components appear as centered cards */
+app-annual-summary,
+app-customers-list {
+	display: block;
+	width: 100%;
+	max-width: 980px;
+	margin: 1.25rem auto;
+	background: var(--card-bg);
+	border-radius: var(--card-radius);
+	box-shadow: var(--card-shadow);
+	padding: 1rem 1.25rem;
+	transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+app-annual-summary:hover,
+app-customers-list:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 10px 30px rgba(16, 24, 40, 0.08);
+}
+
+/* Visual accents (use CSS variables defined in the template :host where available) */
+app-annual-summary {
+	border-left: 4px solid var(--bright-blue, #2b6df6);
+}
+
+app-customers-list {
+	border-left: 4px solid var(--hot-red, #f04438);
+}
+
+/* Small screens: tighter spacing */
+@media (max-width: 650px) {
+	:host {
+		padding: 0.5rem;
+	}
+
+	app-annual-summary,
+	app-customers-list {
+		margin: 0.75rem;
+		padding: 0.75rem;
+	}
+}
+
+/* Utility */
+.card-title {
+	font-size: 1.125rem;
+	font-weight: 600;
+	margin: 0 0 0.5rem 0;
+}
+
+.muted {
+	color: rgba(0,0,0,0.6);
+	font-size: 0.95rem;
+}
+
+/* End of file */

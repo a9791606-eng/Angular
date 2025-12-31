@@ -1,0 +1,41 @@
+.customers-container {
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.customers-container h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.customers-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.customer-item {
+  padding: 0.875rem 1rem;
+  margin-bottom: 0.75rem;
+  background: white;
+  border-left: 4px solid #f04438;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #374151;
+  transition: all 160ms ease;
+  cursor: pointer;
+}
+
+.customer-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(240, 68, 56, 0.1);
+  background: #fff8f7;
+}
+
+.customer-item:last-child {
+  margin-bottom: 0;
+}
